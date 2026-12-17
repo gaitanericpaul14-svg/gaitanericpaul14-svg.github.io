@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Eric Paul L. Gaitan | Portfolio</title>
+  <meta name="description" content="Portfolio of Eric Paul L. Gaitan, BS Information Technology student.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <a href="#about" class="logo">Eric Gaitan</a>
+  <button id="menu-btn" class="menu-btn" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+  <nav id="nav" class="nav">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#showcase">Showcase</a>
+    <a href="#contact">Contact</a>
+    <button id="theme-btn" class="theme-btn" aria-label="Toggle dark mode">Dark</button>
+  </nav>
+</header>
+
+<main>
+  <!-- ABOUT -->
+  <section id="about" class="hero">
+    <img src="assets/profile.jpg" alt="Photo of Eric Paul L. Gaitan" class="avatar">
+    <div>
+      <h1>Eric Paul L. Gaitan</h1>
+      <p class="title">BS Information Technology Student (4-C)</p>
+      <p>I build simple, useful web projects and I'm learning how open source software is made and shared. My goal is to work as a web developer and keep contributing to open source projects.</p>
+      <div class="links">
+        <a class="btn" href="https://github.com/YOUR-USERNAME" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn outline" href="https://www.linkedin.com/in/YOUR-LINKEDIN" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <h2>Technical Skills</h2>
+    <div class="skill-grid">
+      <article>
+        <h3>Languages</h3>
+        <p class="badges"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Python</span><span>PHP</span></p>
+      </article>
+      <article>
+        <h3>Tools</h3>
+        <p class="badges"><span>Git</span><span>GitHub</span><span>Linux</span><span>MySQL</span><span>VS Code</span></p>
+      </article>
+      <article>
+        <h3>Other</h3>
+        <p class="badges"><span>Responsive Design</span><span>Teamwork</span><span>Problem Solving</span></p>
+      </article>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <h2>Featured Projects</h2>
+    <div class="filters">
+      <button class="filter active" data-filter="all">All</button>
+      <button class="filter" data-filter="web">Web</button>
+      <button class="filter" data-filter="school">School</button>
+    </div>
+    <div class="project-grid">
+
+      <article class="card" data-category="web">
+        <img src="assets/project1.png" alt="Screenshot of Project 1">
+        <div class="card-body">
+          <h3>Project 1 Title</h3>
+          <p>Short description of what this project does and why you made it.</p>
+          <p class="badges"><span>HTML</span><span>CSS</span><span>JavaScript</span></p>
+          <p class="card-links">
+            <a href="https://github.com/YOUR-USERNAME/project1" target="_blank" rel="noopener">Source code</a>
+            <a href="https://YOUR-USERNAME.github.io/project1" target="_blank" rel="noopener">Live demo</a>
+          </p>
+        </div>
+      </article>
+
+      <article class="card" data-category="school">
+        <img src="assets/project2.png" alt="Screenshot of Project 2">
+        <div class="card-body">
+          <h3>Project 2 Title</h3>
+          <p>Short description of what this project does and why you made it.</p>
+          <p class="badges"><span>PHP</span><span>MySQL</span></p>
+          <p class="card-links">
+            <a href="https://github.com/YOUR-USERNAME/project2" target="_blank" rel="noopener">Source code</a>
+            <a href="https://YOUR-USERNAME.github.io/project2" target="_blank" rel="noopener">Live demo</a>
+          </p>
+        </div>
+      </article>
+
+      <article class="card" data-category="web school">
+        <img src="assets/project3.png" alt="Screenshot of Project 3">
+        <div class="card-body">
+          <h3>Project 3 Title</h3>
+          <p>Short description of what this project does and why you made it.</p>
+          <p class="badges"><span>Python</span><span>Git</span></p>
+          <p class="card-links">
+            <a href="https://github.com/YOUR-USERNAME/project3" target="_blank" rel="noopener">Source code</a>
+            <a href="https://YOUR-USERNAME.github.io/project3" target="_blank" rel="noopener">Live demo</a>
+          </p>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- OPEN SOURCE & CAPSTONE -->
+  <section id="showcase">
+    <h2>Open Source &amp; Capstone Showcase</h2>
+    <article class="panel">
+      <h3>CIT 240: Open Source Programming</h3>
+      <p>This portfolio is my final capstone. It is hosted on GitHub Pages and its full source code is public in my repository.</p>
+      <ul>
+        <li>Used Git and GitHub for version control and deployment.</li>
+        <li>Built with semantic HTML5, responsive CSS3, and vanilla JavaScript.</li>
+        <li>Add your course activities or open source contributions here.</li>
+      </ul>
+    </article>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Want to work together or just say hi? Send me a message.</p>
+    <ul class="contact-list">
+      <li>Email: <a href="mailto:youremail@example.com">youremail@example.com</a></li>
+      <li>GitHub: <a href="https://github.com/YOUR-USERNAME" target="_blank" rel="noopener">github.com/YOUR-USERNAME</a></li>
+      <li>LinkedIn: <a href="https://www.linkedin.com/in/YOUR-LINKEDIN" target="_blank" rel="noopener">linkedin.com/in/YOUR-LINKEDIN</a></li>
+    </ul>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p>&copy; 2026 Eric Paul L. Gaitan. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
